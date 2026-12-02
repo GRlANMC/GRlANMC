@@ -1,16 +1,15 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**GRlANMC/GRlANMC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<img src="https://i.postimg.cc/gJyRY8rR/grigh1.png" alt="ac puppycism" width="80">  ҂  ame  ಎ   grian (づ ˕↼)  ![](https://komarev.com/ghpvc/?username=GRlANMC&color=ba5131&style=plastic&label=+ʚɞ+ )
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+
+
+  <table>
+    <tr>      
+      <td>
+        <div align="center">      
+        ☼ he it 𓏵 sixteen﹐mlm & tkn  </a>  <br> 
+         <img src="https://i.postimg.cc/k4N4CxxN/IMG-9209.gif" alt="ac puppycism" width="50">  infp 1w9 sx/so ♡ w2i & c﹢h encouraged
