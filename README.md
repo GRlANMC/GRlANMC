@@ -12,4 +12,4 @@
       <td>
         <div align="center">      
         ☼ he it 𓏵 sixteen﹐mlm & tkn  </a>  <br> 
-         <img src="https://i.postimg.cc/k4N4CxxN/IMG-9209.gif" alt="ac puppycism" width="50">  infp 1w9 sx/so ♡ w2i & c﹢h encouraged
+         <img src="https://i.postimg.cc/k4N4CxxN/IMG-9209.gif" alt="ac puppycism" width="20">  infp 1w9 sx/so ♡ w2i & c﹢h encouraged
