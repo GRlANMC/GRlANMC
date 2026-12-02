@@ -21,4 +21,4 @@
   
   <img src="https://i.postimg.cc/QxnRgnJR/grigh2.png" alt="grian" width="450">
 
-  work in progress oki
+  work in progress oki iuve never actualluy made a cute readme before heelpppp
