@@ -17,7 +17,7 @@
  </table>
 ︶︶⠀◟ † ◞⠀︶︶
 
-  <a href="https://github.com/ROMERlCA/"><img src="https://img.shields.io/badge/main-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a>｡ <a href="https://usa.atabook.org/"><img src="https://img.shields.io/badge/ata-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a>｡ <a href="https://rentry.co/rusame/"><img src="https://img.shields.io/badge/extended-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a> ՞ ಣ
+  <a href="https://github.com/ROMERlCA/"><img src="https://file.garden/ZiNgQQJApRIOcdGR/Untitled122_20261202145436.png" alt="main" width="80"/></a> ｡ <a href="https://usa.atabook.org/"><img src="https://file.garden/ZiNgQQJApRIOcdGR/Untitled122_20261202145504.png" alt="atabook" width="66"/></a> ｡ <a href="https://rentry.co/rusame/"><img src="https://file.garden/ZiNgQQJApRIOcdGR/Untitled122_20261202145628.png" alt="extended" width="70"/></a> ՞ ಣ
   
   <img src="https://i.postimg.cc/QxnRgnJR/grigh2.png" alt="grian" width="450">
 
